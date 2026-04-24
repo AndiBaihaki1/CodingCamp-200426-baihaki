@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodingCamp - Life Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="container">
+        <header class="dashboard-header">
+            <section class="greeting-area">
+                <h1 id="greetingText">Loading...</h1>
+                <time id="clockDisplay" class="clock">00:00:00</time>
+                <p id="dateDisplay"></p>
+            </section>
+            
+            <nav class="theme-nav">
+                <button id="toggleTheme" class="btn-secondary">Ganti Tema</button>
+            </nav>
+        </header>
+
+        <section class="dashboard-grid">
+            
+            <article class="card">
+                <h3>Focus Timer</h3>
+                <output id="timer" class="display-large">25:00</output>
+                <nav class="controls">
+                    <button id="startBtn" class="btn-success">Start</button>
+                    <button id="stopBtn" class="btn-warning">Stop</button>
+                    <button id="resetBtn" class="btn-danger">Reset</button>
+                </nav>
+            </article>
+
+            <article class="card">
+                <h3>To-Do List</h3>
+                <section class="input-group">
+                    <input type="text" id="todoInput" placeholder="Tugas baru...">
+                    <button id="addTodoBtn">Tambah</button>
+                </section>
+                <ul id="todoList" class="list-container"></ul>
+            </article>
+
+            <article class="card">
+                <h3>Quick Links</h3>
+                <nav id="linksContainer" class="links-grid">
+                    <a href="https://github.com" target="_blank" class="link-btn">GitHub</a>
+                    <a href="https://google.com" target="_blank" class="link-btn">Google</a>
+                </nav>
+            </article>
+
+        </section>
+    </main>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
